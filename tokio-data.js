@@ -4,17 +4,19 @@ places.push(...[
     "id": "T1-0",
     "day": "tokio1",
     "shortName": "Base Tokio",
-    "title": "Alojamiento en Tokio: Koenji",
-    "jp": "高円寺",
-    "lat": 35.7053,
-    "lng": 139.6496,
+    "title": "OMO5 Tokyo Otsuka by Hoshino Resorts",
+    "jp": "OMO5東京大塚 by 星野リゾート",
+    "lat": 35.7326,
+    "lng": 139.7272,
     "city": "Tokio",
     "time": "Llegada",
-    "price": "Hotel pendiente",
-    "activity": "Llegada a Tokio, traslado y check-in en Koenji. Línea JR Chūō directa a Kichijoji, Nakano y Shinjuku (a solo 6-10 min, desde donde sale el tren a Gotemba).",
-    "desc": "Base elegida para las cinco noches en Tokio; barrio con ambiente local, izakayas y tiendas vintage (hotel concreto pendiente).",
-    "tip": "Desde la estación de Koenji llegáis directos a Shinjuku por la línea Chūō-Sōbu para coger el Romancecar a Gotemba y conectar con toda la ciudad.",
-    "type": "start"
+    "price": "Alojamiento en Otsuka",
+    "activity": "Llegada a Tokio, traslado y check-in en el OMO5 Tokyo Otsuka (a 1 min de la estación JR Otsuka, en la línea Yamanote). Conexión directa a Shinjuku, Nippori/Yanaka y Shin-Okubo.",
+    "desc": "Base elegida para las cinco noches en Tokio, junto a la estación de Otsuka y el tranvía Toden Arakawa, en un barrio tranquilo y muy bien conectado.",
+    "tip": "Desde Otsuka llegáis directos a Shinjuku en unos 12 min por la línea Yamanote para coger el Romancecar a Gotemba y moveros fácil por todo Tokio.",
+    "type": "start",
+    "sourceUrl": "https://hoshinoresorts.com/en/hotels/omo5tokyootsuka/",
+    "sourceLabel": "Hoshino Resorts"
   },
   {
     "base": "tokio",
@@ -28,7 +30,7 @@ places.push(...[
     "city": "Tokio",
     "time": "Noche · opcional",
     "price": "Cena según consumo",
-    "activity": "Paseo corto y cena coreana a unos 10 min directos desde Koenji (línea Chūō-Sōbu hasta Ōkubo), sin forzar el día de llegada.",
+    "activity": "Paseo corto y cena coreana a unos 10 min directos desde Otsuka por la línea Yamanote, sin forzar el día de llegada.",
     "desc": "Calles llenas de barbacoas, puestos de perritos coreanos y tiendas de k-pop.",
     "tip": "Si llegáis cansados, saltadlo sin remordimientos.",
     "type": "attraction"
@@ -91,7 +93,7 @@ places.push(...[
     "city": "Tokio",
     "time": "16:00 - 21:00",
     "price": "Paseo, compras y cena",
-    "activity": "Tiendas de segunda mano, galerías Pal y Look, discos, y cena en las tabernas de debajo de las vías, ya en vuestro barrio.",
+    "activity": "Tiendas de segunda mano, galerías Pal y Look, discos, y cena en las tabernas de debajo de las vías.",
     "desc": "El barrio más punk y alternativo de Tokio, con mucho menos turismo que Harajuku.",
     "tip": "El gran festival Awa Odori de Koenji suele ser el último fin de semana de agosto: comprobadlo si movéis las fechas.",
     "photo": {
@@ -325,18 +327,18 @@ places.push(...[
 Object.assign(routesData, {
  "tokio1": [
   {
-   "from": [35.7053, 139.6496],
+   "from": [35.7326, 139.7272],
    "to": [35.7013, 139.7001],
    "type": "rail",
-   "duration": "línea Chūō-Sōbu hasta Ōkubo, unos 10 min"
+   "duration": "línea Yamanote directa, unos 10 min"
   }
  ],
  "tokio2": [
   {
-   "from": [35.7053, 139.6496],
+   "from": [35.7326, 139.7272],
    "to": [35.7008, 139.5742],
    "type": "rail",
-   "duration": "línea Chūō-Sōbu, unos 10 min"
+   "duration": "Yamanote a Shinjuku + línea Chūō, unos 35 min"
   },
   {
    "from": [35.7008, 139.5742],
@@ -348,15 +350,15 @@ Object.assign(routesData, {
    "from": [35.7092, 139.6656],
    "to": [35.7053, 139.6511],
    "type": "rail",
-   "duration": "una parada (de vuelta al barrio)"
+   "duration": "una parada"
   }
  ],
  "tokio3": [
   {
-   "from": [35.7053, 139.6496],
+   "from": [35.7326, 139.7272],
    "to": [35.6488, 139.6474],
    "type": "rail",
-   "duration": "línea Chūō a Shinjuku + Odakyu, unos 30 min"
+   "duration": "Yamanote a Shinjuku + Odakyu, unos 35 min"
   },
   {
    "from": [35.6488, 139.6474],
@@ -379,10 +381,10 @@ Object.assign(routesData, {
  ],
  "tokio4": [
   {
-   "from": [35.7053, 139.6496],
+   "from": [35.7326, 139.7272],
    "to": [35.7276, 139.7657],
    "type": "rail",
-   "duration": "Chūō a Shinjuku + Yamanote a Nippori, unos 35 min"
+   "duration": "línea Yamanote directa a Nippori, unos 10 min"
   },
   {
    "from": [35.7276, 139.7657],
@@ -405,10 +407,10 @@ Object.assign(routesData, {
  ],
  "tokio5": [
   {
-   "from": [35.7053, 139.6496],
+   "from": [35.7326, 139.7272],
    "to": [35.6799, 139.7977],
    "type": "rail",
-   "duration": "tren y metro (vía Shinjuku o línea Tozai), unos 35-40 min"
+   "duration": "tren y metro (vía Kasuga / línea Oedo), unos 30 min"
   },
   {
    "from": [35.6799, 139.7977],

@@ -40,14 +40,14 @@
     // `n` es el número de día dentro del viaje (1 = vuelo de ida)
     const tripStructure = {
       tokio: { name: 'Tokio', icon: '🗼', nights: 5, color: '#e0484f', days: [
-        { id: 'tokio1', n: 2, title: 'Llegada', color: '#e0484f', text: 'Llegada a Tokio y primera cena tranquila. Alojamiento en Koenji.' },
+        { id: 'tokio1', n: 2, title: 'Llegada', color: '#e0484f', text: 'Llegada a Tokio y primera cena tranquila. Base en el hotel OMO5 Tokyo Otsuka.' },
         { id: 'tokio2', n: 3, title: 'Kichijoji, Nakano y Koenji', color: '#0ea5e9', text: 'El oeste de Tokio por la línea Chuo: parque Inokashira, coleccionismo en Nakano Broadway y tarde-noche vintage en Koenji.' },
         { id: 'tokio3', n: 4, title: 'Gotokuji, Shimokitazawa y Nakameguro', color: '#10b981', text: 'Gatos de la suerte, ropa de segunda mano, la librería de Daikanyama y cena junto al canal.' },
         { id: 'tokio4', n: 5, title: 'Yanaka Ginza, Jimbocho y Kagurazaka', color: '#d97706', text: 'El Tokio antiguo: Yanaka con calma, santuario Nezu, librerías de viejo y cena en los callejones de Kagurazaka.' },
         { id: 'tokio5', n: 6, title: 'Kiyosumi y Kuramae', color: '#8b5cf6', text: 'Jardín y café junto a los canales y tarde tranquila de papelería y artesanos en Kuramae.' }
       ] },
       gotemba: { name: 'Gotemba', icon: '🗻', nights: 1, color: '#4f6fa8', days: [
-        { id: 'gotemba1', n: 7, title: 'Fuji, outlet y onsen', color: '#4f6fa8', text: 'Tren directo desde Shinjuku (a 6-10 min desde Koenji), tarde en los Gotemba Premium Outlets y noche con onsen a los pies del Fuji.' }
+        { id: 'gotemba1', n: 7, title: 'Fuji, outlet y onsen', color: '#4f6fa8', text: 'Tren directo desde Shinjuku (a 12 min en Yamanote desde Otsuka), tarde en los Gotemba Premium Outlets y noche con onsen a los pies del Fuji.' }
       ] },
       nagoya: { name: 'Nagoya', icon: '🏯', nights: 3, color: '#b7791f', days: [
         { id: 'nagoya1', n: 8, title: 'Osu y Sakae', color: '#b7791f', text: 'Viaje desde Gotemba y primera tarde en las galerías de Osu.' },
