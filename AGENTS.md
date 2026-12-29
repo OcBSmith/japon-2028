@@ -1,5 +1,11 @@
 # Guía del proyecto
 
+## Flujo de publicación en GitHub
+
+- Cada vez que el usuario pida un cambio en el proyecto, tras aplicarlo y verificarlo, hacer `commit` e integrarlo (merge/push) en la rama `main` de GitHub (`origin/main`) para que quede publicado en GitHub Pages (`https://ocbsmith.github.io/japon-2028/`).
+- Si un cambio se desarrolla en una rama separada, hacer merge a `main` y subir `main` a `origin`.
+- Antes de subir, revisar `git status` y los cambios para no incluir archivos temporales ni credenciales.
+
 ## NotebookLM MCP
 
 - El servidor MCP configurado en Codex usa `notebooklm-py[mcp]` mediante `uv` y el almacén de certificados de Windows (`--system-certs` y `truststore`). No sustituirlo por el paquete distinto `notebooklm-mcp`.
