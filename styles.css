@@ -408,3 +408,9 @@ aside > div:first-child {
 
 
 
+
+/* En el móvil, las ciudades van en una sola fila deslizable */
+@media (max-width: 640px) {
+  #filter-buttons { flex-wrap: nowrap !important; overflow-x: auto; width: 100%; padding: 4px; scrollbar-width: none; }
+  #filter-buttons .filter-btn { white-space: nowrap; flex-shrink: 0; }
+}
