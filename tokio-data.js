@@ -313,34 +313,11 @@ places.push(...[
     "lat": 35.7031,
     "lng": 139.7906,
     "city": "Tokio",
-    "time": "12:20 - 14:30",
+    "time": "12:20 - tarde",
     "price": "Paseo, comida y compras",
     "activity": "Comida y talleres pequeños: papelería, cuero, chocolate y cerámica.",
     "desc": "Antiguo barrio de almacenes junto al río Sumida, ahora lleno de tiendas de artesanos.",
     "tip": "Muchas tiendas cierran los lunes.",
-    "type": "attraction"
-  },
-  {
-    "base": "tokio",
-    "id": "T5-3",
-    "day": "tokio5",
-    "shortName": "Akihabara",
-    "title": "Akihabara · electrónica, retro y recreativos",
-    "jp": "秋葉原",
-    "lat": 35.6983,
-    "lng": 139.7731,
-    "city": "Tokio",
-    "time": "15:00 - 20:00",
-    "price": "Entrada libre / compras",
-    "activity": "Videojuegos retro, gashapones, figuras y salas recreativas.",
-    "desc": "El gran barrio otaku, que no estaba en el plan de 2026.",
-    "tip": "Los domingos por la tarde suelen cortar al tráfico la avenida principal.",
-    "photo": {
-      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Sotokanda%2C%20Akihabara%20Electric%20Town%20at%20night%2020231114.png?width=900",
-      "alt": "Akihabara de noche",
-      "source": "https://commons.wikimedia.org/wiki/File:Sotokanda%2C_Akihabara_Electric_Town_at_night_20231114.png",
-      "credit": "Phineyes · CC0 · Wikimedia Commons"
-    },
     "type": "attraction"
   }
 ]);
@@ -438,12 +415,6 @@ Object.assign(routesData, {
    "to": [35.7031, 139.7906],
    "type": "rail",
    "duration": "metro Oedo"
-  },
-  {
-   "from": [35.7031, 139.7906],
-   "to": [35.6983, 139.7731],
-   "type": "rail",
-   "duration": "metro o 25 min a pie"
   }
  ]
 });
