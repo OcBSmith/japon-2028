@@ -11,7 +11,7 @@ places.push(...[
     "city": "Tokio",
     "time": "Mañana",
     "price": "Billete con reserva",
-    "activity": "Salida en el Romancecar Fujisan, directo hasta Gotemba.",
+    "activity": "Traslado corto desde el alojamiento en Koenji hasta Shinjuku (6-10 min en línea JR Chūō) y salida en el Romancecar Fujisan, directo hasta Gotemba.",
     "desc": "Todos los asientos son reservados y hay pocas salidas al día.",
     "tip": "Enviad las maletas grandes de Tokio al hotel de Nagoya y viajad con equipaje para una noche.",
     "type": "start",

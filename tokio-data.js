@@ -4,16 +4,16 @@ places.push(...[
     "id": "T1-0",
     "day": "tokio1",
     "shortName": "Base Tokio",
-    "title": "Zona base sugerida: Shinjuku",
-    "jp": "新宿",
-    "lat": 35.6908,
-    "lng": 139.7003,
+    "title": "Alojamiento en Tokio: Koenji",
+    "jp": "高円寺",
+    "lat": 35.7053,
+    "lng": 139.6496,
     "city": "Tokio",
     "time": "Llegada",
     "price": "Hotel pendiente",
-    "activity": "Llegada a Tokio, traslado y check-in. Shinjuku tiene línea directa a Koenji, Nakano y Kichijoji, y de aquí sale el tren a Gotemba.",
-    "desc": "Punto de referencia para las cinco noches; todavía no hay hotel elegido.",
-    "tip": "Si preferís repetir Asakusa, se adapta: solo cambian los trayectos de ida y vuelta.",
+    "activity": "Llegada a Tokio, traslado y check-in en Koenji. Línea JR Chūō directa a Kichijoji, Nakano y Shinjuku (a solo 6-10 min, desde donde sale el tren a Gotemba).",
+    "desc": "Base elegida para las cinco noches en Tokio; barrio con ambiente local, izakayas y tiendas vintage (hotel concreto pendiente).",
+    "tip": "Desde la estación de Koenji llegáis directos a Shinjuku por la línea Chūō-Sōbu para coger el Romancecar a Gotemba y conectar con toda la ciudad.",
     "type": "start"
   },
   {
@@ -28,7 +28,7 @@ places.push(...[
     "city": "Tokio",
     "time": "Noche · opcional",
     "price": "Cena según consumo",
-    "activity": "Paseo corto y cena coreana a una parada de Shinjuku, sin forzar el día de llegada.",
+    "activity": "Paseo corto y cena coreana a unos 10 min directos desde Koenji (línea Chūō-Sōbu hasta Ōkubo), sin forzar el día de llegada.",
     "desc": "Calles llenas de barbacoas, puestos de perritos coreanos y tiendas de k-pop.",
     "tip": "Si llegáis cansados, saltadlo sin remordimientos.",
     "type": "attraction"
@@ -91,7 +91,7 @@ places.push(...[
     "city": "Tokio",
     "time": "16:00 - 21:00",
     "price": "Paseo, compras y cena",
-    "activity": "Tiendas de segunda mano, galerías Pal y Look, discos, y cena en las tabernas de debajo de las vías.",
+    "activity": "Tiendas de segunda mano, galerías Pal y Look, discos, y cena en las tabernas de debajo de las vías, ya en vuestro barrio.",
     "desc": "El barrio más punk y alternativo de Tokio, con mucho menos turismo que Harajuku.",
     "tip": "El gran festival Awa Odori de Koenji suele ser el último fin de semana de agosto: comprobadlo si movéis las fechas.",
     "photo": {
@@ -348,38 +348,38 @@ places.push(...[
 Object.assign(routesData, {
  "tokio1": [
   {
-   "from": [35.6908, 139.7003],
+   "from": [35.7053, 139.6496],
    "to": [35.7013, 139.7001],
    "type": "rail",
-   "duration": "una parada"
+   "duration": "línea Chūō-Sōbu hasta Ōkubo, unos 10 min"
   }
  ],
  "tokio2": [
   {
-   "from": [35.6908, 139.7003],
+   "from": [35.7053, 139.6496],
    "to": [35.7008, 139.5742],
    "type": "rail",
-   "duration": "línea Chuo, unos 15 min"
+   "duration": "línea Chūō-Sōbu, unos 10 min"
   },
   {
    "from": [35.7008, 139.5742],
    "to": [35.7092, 139.6656],
    "type": "rail",
-   "duration": "línea Chuo"
+   "duration": "línea Chūō"
   },
   {
    "from": [35.7092, 139.6656],
    "to": [35.7053, 139.6511],
    "type": "rail",
-   "duration": "una parada"
+   "duration": "una parada (de vuelta al barrio)"
   }
  ],
  "tokio3": [
   {
-   "from": [35.6908, 139.7003],
+   "from": [35.7053, 139.6496],
    "to": [35.6488, 139.6474],
    "type": "rail",
-   "duration": "línea Odakyu"
+   "duration": "línea Chūō a Shinjuku + Odakyu, unos 30 min"
   },
   {
    "from": [35.6488, 139.6474],
@@ -402,10 +402,10 @@ Object.assign(routesData, {
  ],
  "tokio4": [
   {
-   "from": [35.6908, 139.7003],
+   "from": [35.7053, 139.6496],
    "to": [35.7276, 139.7657],
    "type": "rail",
-   "duration": "línea Yamanote a Nippori"
+   "duration": "Chūō a Shinjuku + Yamanote a Nippori, unos 35 min"
   },
   {
    "from": [35.7276, 139.7657],
@@ -428,10 +428,10 @@ Object.assign(routesData, {
  ],
  "tokio5": [
   {
-   "from": [35.6908, 139.7003],
+   "from": [35.7053, 139.6496],
    "to": [35.6799, 139.7977],
    "type": "rail",
-   "duration": "metro"
+   "duration": "tren y metro (vía Shinjuku o línea Tozai), unos 35-40 min"
   },
   {
    "from": [35.6799, 139.7977],
